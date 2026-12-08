@@ -1,0 +1,30 @@
+{
+  "skill_name": "routr-router",
+  "description": "Held-out selection prompts, written after the router descriptions were finalised and never used to tune them. Phrased the way people actually type: vague, terse, or mixing concerns.",
+  "prompts": [
+    { "prompt": "why is this page so slow to load", "expected_router": "routr-perf" },
+    { "prompt": "app crashes on startup after I upgraded next", "expected_router": "routr-debug" },
+    { "prompt": "users say they get logged out randomly", "expected_router": "routr-debug" },
+    { "prompt": "ok the fix looks right, commit it and open a PR", "expected_router": "routr-ship" },
+    { "prompt": "make me a settings page with a sidebar and dark mode toggle", "expected_router": "routr-frontend" },
+    { "prompt": "this dashboard looks dated, give it a modern look", "expected_router": "routr-frontend" },
+    { "prompt": "add a subtle fade-in when the cards appear", "expected_router": "routr-motion" },
+    { "prompt": "I want to build a todo app, help me think it through first", "expected_router": "routr-plan" },
+    { "prompt": "poke holes in my idea for a habit tracker before I write code", "expected_router": "routr-plan" },
+    { "prompt": "new here, walk me through how this codebase is organised", "expected_router": "routr-explore" },
+    { "prompt": "set up Resend so we can send transactional emails", "expected_router": "routr-integrate" },
+    { "prompt": "add a chatbot that answers questions from our docs", "expected_router": "routr-ai" },
+    { "prompt": "build a multi-agent system where a planner hands tasks to workers", "expected_router": "routr-agents" },
+    { "prompt": "make a short promo video for our launch", "expected_router": "routr-video" },
+    { "prompt": "add a profile screen to the expo app", "expected_router": "routr-mobile" },
+    { "prompt": "write the app store description and keywords", "expected_router": "routr-marketing" },
+    { "prompt": "push this to production", "expected_router": "routr-deploy" },
+    { "prompt": "add a column for created_at and backfill it", "expected_router": "routr-database" },
+    { "prompt": "review my PR before I merge", "expected_router": "routr-review" },
+    { "prompt": "this file is 2000 lines, split it up", "expected_router": "routr-refactor" },
+    { "prompt": "add tests for the auth module first, then implement the fix", "expected_router": "routr-test" },
+    { "prompt": "click through the staging site and tell me what's broken", "expected_router": "routr-qa" },
+    { "prompt": "is our API vulnerable to anything obvious", "expected_router": "routr-security" },
+    { "prompt": "help me with this project", "expected_router": "routr-router" }
+  ]
+}

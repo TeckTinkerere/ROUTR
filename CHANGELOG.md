@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- **With vs without ROUTR eval.** `evals/selection/` measures whether adding ROUTR to a 68-skill public library helps an agent pick the right skill: 50 prompts (26 from `routr-router.eval.json` plus 24 held-out), 2 shuffled trials, Claude Sonnet. Right-skill picks when the skill is installed rose from 56% to 91%, and boundary pairs from 44% to 94%. The README's "Measured routing quality" section now opens with the table.
+
 ## [2.2.0] - 2026-11-01
 
 ### Added
