@@ -35,7 +35,7 @@ You installed dozens of skills. The agent picks the wrong one, reads whole files
 
 - **Right skill, first time.** Each router has a tight `Use when:` / `Not for:` description, so the agent chooses from the slash-menu text alone.
 - **Whole route, announced upfront.** Real requests span several routers ("fix the 500 and ship it"). ROUTR plans up to three steps, with one router active at a time.
-- **Measured, not guessed.** Adversarial eval prompts, a validator in CI, and published blind model runs. Results below identify the benchmark used for each measurement.
+- **Measured, not guessed.** With a 68-skill library, ROUTR raised right-skill picks from 56% to 91% ([details](#with-vs-without-routr)). Adversarial eval prompts, a validator in CI, and published blind model runs back it up.
 
 > Routers route. Install **child skill bundles** for full depth, see the [skill registry](skills/routr-catalog/references/skill-registry.md). Missing children fall back to built-in `routr-depth-*` skills or the router's `references/fallback.md`.
 
@@ -173,6 +173,22 @@ Evals support `acceptable_routers` and `acceptable_chains` for prompts with more
 ---
 
 ## Measured routing quality
+
+### With vs without ROUTR
+
+Does installing ROUTR help an agent that already has a big skill library? This test uses 68 real public skills (Anthropic, Vercel, obra/superpowers, HyperFrames and others), 50 prompts and 2 shuffled trials, with Claude Sonnet picking one skill per prompt. The run without ROUTR gets full credit for picking the right child skill directly.
+
+| | Without ROUTR | With ROUTR |
+|---|---|---|
+| **Right skill picked, when it's installed** | 56% | **91%** |
+| Boundary pairs (debug vs ship, QA vs test, perf vs debug…) | 44% | **94%** |
+| Held-out everyday prompts ("push this to production") | 46% | **96%** |
+| Right skill not installed (database, Expo, SEO…) | 0% | **100%** via depth fallback |
+| Picks the prompt rules out | 4 | 0 |
+
+Without routers, one skill with a pushy description (`brainstorming`: *"You MUST use this before any creative work"*) took 20 of the 56 misses, including landing pages, database columns and an Expo screen. Method, caveats and every pick: [evals/selection/](evals/selection/). Run it on your own library with `python evals/selection/run.py freeze && python evals/selection/run.py run`.
+
+### Router accuracy
 
 The current suite has **245 prompts across 23 files** (231 routing cases, 14 behavior-only cases). Adding `routr-spec` preserved the original static results, introduced zero new `must_not_load` violations, and passed all 31 new cases in an isolated blind model run. Full methods, limitations and before/after results: [routr-spec validation](docs/plans/2026-10-16-routr-spec.md).
 
