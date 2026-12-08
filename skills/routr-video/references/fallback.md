@@ -2,7 +2,7 @@
 
 Use when neither `brag` nor `hyperframes` is installed and there's no time to run the install command first (e.g. offline, sandboxed, or mid-deadline).
 
-## Iron law
+## Core rule
 
 ```
 NEVER LOAD REMOTION + HYPERFRAMES IN PARALLEL FOR A ONE-OFF CLIP

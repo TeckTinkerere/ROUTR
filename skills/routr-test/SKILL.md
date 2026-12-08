@@ -19,7 +19,7 @@ description: "Write and run tests (TDD, unit, E2E, Playwright). Use when: add te
 - Diagnosing *why* an existing test fails → `routr-debug`
 - Fixing the code so a test passes and shipping the diff → `routr-ship`
 
-## Iron law
+## Core rule
 
 **Failing test before implementation when doing TDD — never write the pass first.**
 

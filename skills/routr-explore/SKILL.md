@@ -18,7 +18,7 @@ description: "Explain how the codebase works without changing code. Use when: 'h
 - Changing code → `routr-ship`
 - Reconstruct product contracts, reconcile requirements or maintain a living spec → `routr-spec`
 
-## Iron law
+## Core rule
 
 **Map before you read — SymDex/lean-ctx narrow the search before any full-file read.**
 

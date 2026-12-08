@@ -15,7 +15,7 @@ description: "Add or polish animations (Framer Motion, scroll, transitions). Use
 
 - Building new pages or components → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **`useReducedMotion()` is mandatory — no animation ships without a reduced-motion guard.**
 

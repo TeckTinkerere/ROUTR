@@ -43,7 +43,7 @@ description: "One line WHAT. Use when: trigger1, trigger2, user phrases."
 ## Do not activate
 - Adjacent skill owns this: `routr-other`
 
-## Iron law
+## Core rule
 One non-negotiable rule.
 
 ## 0. Bootstrap

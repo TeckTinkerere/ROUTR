@@ -2,7 +2,7 @@
 
 Use when both `agent-browser` and `webapp-testing` are unavailable and there's no `routr-depth-qa` to fall back to.
 
-## Iron law
+## Core rule
 
 ```
 CLAIM NOTHING WORKS UNTIL YOU'VE ACTUALLY DRIVEN THE BROWSER AND SEEN IT

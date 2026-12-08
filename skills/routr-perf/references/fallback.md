@@ -2,7 +2,7 @@
 
 Use when none of the bootstrap skills in `SKILL.md` are available.
 
-## Iron law
+## Core rule
 
 ```
 MEASURE BEFORE AND AFTER — NO OPTIMIZATION WITHOUT A BASELINE NUMBER

@@ -20,7 +20,7 @@ description: "Plan future work: brainstorm, PRD, stress-test ideas. Use when: ne
 - Reconstruct existing product behavior or reconcile original requirements → `routr-spec`
 - Agent system design → `routr-agents`
 
-## Iron law
+## Core rule
 
 **No implementation until brainstorm output is approved or open questions are explicit.**
 

@@ -7,7 +7,7 @@ description: "Brainstorm and PRD gate when brainstorming skill is not installed.
 
 Fallback depth for `routr-plan`. Load only when `brainstorming` is not installed.
 
-## Iron law
+## Core rule
 
 **No implementation until approach approved or open questions explicit.**
 

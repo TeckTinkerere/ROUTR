@@ -15,7 +15,7 @@ description: "Improve code structure without changing behavior. Use when: refact
 
 - Fixing a bug (behavior change) → `routr-debug` / `routr-ship`
 
-## Iron law
+## Core rule
 
 **No refactor without a green safety net first — tests or characterization tests before touching structure.**
 

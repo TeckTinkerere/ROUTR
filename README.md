@@ -126,13 +126,13 @@ flowchart TD
 4. The router tells the agent which **child skills** to read, and uses its depth skill or local fallback if they are missing.
 5. At the exit condition the router **hands off**. The agent re-checks the plan and drops steps that no longer apply.
 
-The machine-readable source of truth for handoffs, companions and chains is [`routes.json`](skills/routr-catalog/references/routes.json). Design notes live in [docs/architecture.md](docs/architecture.md) and [docs/plans/](docs/plans/).
+The machine-readable source of truth for handoffs, companions and chains is [`routes.json`](skills/routr-catalog/references/routes.json). Design notes live in [docs/architecture.md](docs/architecture.md) and [docs/design/](docs/design/).
 
 ---
 
 ## Multi-route plans
 
-The iron law stays: **one router active at a time.** What changes is that the agent plans the whole route before starting.
+The core rule stays: **one router active at a time.** What changes is that the agent plans the whole route before starting.
 
 ```
 ROUTR plan: routr-debug → routr-ship → routr-deploy
@@ -190,7 +190,7 @@ Without routers, one skill with a pushy description (`brainstorming`: *"You MUST
 
 ### Router accuracy
 
-The current suite has **245 prompts across 23 files** (231 routing cases, 14 behavior-only cases). Adding `routr-spec` preserved the original static results, introduced zero new `must_not_load` violations, and passed all 31 new cases in an isolated blind model run. Full methods, limitations and before/after results: [routr-spec validation](docs/plans/2026-10-16-routr-spec.md).
+The current suite has **245 prompts across 23 files** (231 routing cases, 14 behavior-only cases). Adding `routr-spec` preserved the original static results, introduced zero new `must_not_load` violations, and passed all 31 new cases in an isolated blind model run. Full methods, limitations and before/after results: [routr-spec validation](docs/design/routr-spec.md).
 
 Routing is tested, not assumed. The historical blind runs below used a **Haiku 4.5** subagent that could read only the exported prompt file and menu, with no expected answers. These measurements predate `routr-spec`; their prompt counts describe those runs, not the current suite.
 
@@ -212,7 +212,7 @@ On the 28 tuned chain prompts, chain exact-match moved from 85.7% / 82.1% to 85.
 - The historical multi-route benchmark had **176 prompts** across **21 eval files**, covering every then-existing situational router with adversarial boundary pairs, including 20 multi-intent prompts in `evals/multi-route.eval.json` (20/20 router accuracy in both runs).
 - Handoff lists alone barely moved chain scores. Explicit composition rules did, and the gain held on prompts the rules were never tuned on. To reproduce the comparison, run `--export-prompts` with and without `--no-route-guide`.
 - Single runs vary by about ±3 points, so compare averages. The offline static mode is only a lexical smoke test and is not a quality claim.
-- Details: [docs/plans/2026-09-25-routr-v2.1.md](docs/plans/2026-09-25-routr-v2.1.md) and [docs/plans/2026-10-09-multi-route.md](docs/plans/2026-10-09-multi-route.md).
+- Details: [docs/design/v2.1-measured-routing.md](docs/design/v2.1-measured-routing.md) and [docs/design/multi-route-plans.md](docs/design/multi-route-plans.md).
 - One caveat: a single small model on one benchmark you can read. Your agent, model and prompts will differ. That is what [misroute reports](https://github.com/TeckTinkerere/ROUTR/issues/new?template=misroute.yml) are for.
 
 **Reproduce it:**

@@ -9,7 +9,7 @@ Content whose subject is the data: metrics recaps, year-in-review, per-customer 
 
 The dividing line is not the amount of data, it is whether the *render* repeats. Ten metrics in one clip is the first shape. One metric across ten thousand users is the second.
 
-## Iron law
+## Core rule
 
 **No number reaches the screen without a source.** Every figure traces to a file, query, or API response you actually read. If a beat needs a number nobody has, cut the beat — do not estimate, round up, or invent a plausible one.
 

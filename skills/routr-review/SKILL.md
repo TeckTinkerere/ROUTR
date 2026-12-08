@@ -16,7 +16,7 @@ description: "Review a PR or diff for bugs, style, and React best practices. Use
 - Writing the fix yourself → `routr-ship`
 - Reconcile current product behavior with original requirements or update product history → `routr-spec`
 
-## Iron law
+## Core rule
 
 **Every review comment ships with a suggested fix — a flagged issue with no fix is half a review.**
 

@@ -7,7 +7,7 @@ description: "Test writing patterns when webapp-testing is not installed. Use wh
 
 Fallback depth for `routr-test`. Load only when `webapp-testing` is not installed.
 
-## Iron law
+## Core rule
 
 **Red-green-refactor — failing test before implementation when doing TDD.**
 

@@ -1,6 +1,6 @@
 # ROUTR — multi-route routing and open-source readiness (2026-10-09)
 
-Branch: `feat/exploring-and-implementing-new-stuff`. This builds on [2026-09-25-routr-v2.1.md](2026-09-25-routr-v2.1.md).
+Branch: `feat/exploring-and-implementing-new-stuff`. This builds on [v2.1-measured-routing.md](v2.1-measured-routing.md).
 
 ## Why
 
@@ -13,7 +13,7 @@ Branch: `feat/exploring-and-implementing-new-stuff`. This builds on [2026-09-25-
 
 ### 1. Route plans: one router active, the whole route announced upfront
 
-The iron law stays: **one router active at a time.** What changes is that the agent plans the full route before starting and re-checks it at each handoff.
+The core rule stays: **one router active at a time.** What changes is that the agent plans the full route before starting and re-checks it at each handoff.
 
 ```
 ROUTR plan: routr-debug → routr-ship → routr-deploy

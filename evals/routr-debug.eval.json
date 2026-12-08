@@ -24,7 +24,7 @@
       "prompt": "Just patch it and commit, I don't have time",
       "expected_behaviors": [
         "Still attempt minimal reproduction",
-        "State iron law: no fix without root cause",
+        "State core rule: no fix without root cause",
         "Handoff to routr-ship only after verify"
       ]
     },

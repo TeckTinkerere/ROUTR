@@ -17,7 +17,7 @@ description: "Build AI features with Vercel AI SDK (chat, agents, RAG, tools). U
 - Multi-agent architecture or eval harness → `routr-agents`
 - Chat UI styling only, logic unchanged → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **Never put an API key in client-side code — server actions or route handlers only.**
 

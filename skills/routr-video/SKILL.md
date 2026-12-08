@@ -19,7 +19,7 @@ description: "Pick and run the right video workflow (launch, product marketing, 
 - Marketing copy only → `routr-marketing`
 - Screen recording → `agent-browser` / manual capture
 
-## Iron law
+## Core rule
 
 **One workflow owns the deliverable; capability skills are loaded mid-flight, never in parallel with a second workflow.** Never load Remotion + HyperFrames for the same clip.
 

@@ -17,7 +17,7 @@ description: "Integrate a third-party library using up-to-date docs. Use when: '
 - Internal codebase exploration, no library involved → `routr-explore`
 - Debugging a library error → `routr-debug`
 
-## Iron law
+## Core rule
 
 **Never guess an API — verify against find-docs and the installed package version before writing code.**
 

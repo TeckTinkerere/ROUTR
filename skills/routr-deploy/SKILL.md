@@ -17,7 +17,7 @@ description: "Deploy to Vercel, preview environments, or app stores. Use when: d
 - Writing the code or fix itself → `routr-ship`
 - Post-deploy browser QA → `routr-qa`
 
-## Iron law
+## Core rule
 
 **Never deploy without the pre-deploy gate passing — tests, build, env vars, migrations.**
 

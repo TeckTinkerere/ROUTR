@@ -19,7 +19,7 @@ description: "Test the app in a real browser (click, screenshot, smoke test). Us
 - A bug was found — now fix it → `routr-debug`
 - No running app / preview URL available → can't verify; say so
 
-## Iron law
+## Core rule
 
 **Claim nothing works until you've actually driven the browser and seen it — reading the code is not verification.**
 

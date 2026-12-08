@@ -19,7 +19,7 @@ Pick **one** `routr-*` skill, announce it in one line, then read and follow that
 
 - Intent already clear — load the specific `routr-*` directly (its `description` already disambiguates)
 
-## Iron law
+## Core rule
 
 **One router at a time — never load unrelated `routr-*` skills in parallel.**
 
