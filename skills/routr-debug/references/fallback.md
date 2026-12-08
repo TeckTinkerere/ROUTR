@@ -2,7 +2,7 @@
 
 Use when `systematic-debugging` and `routr-depth-debug` are both unavailable.
 
-## Iron law
+## Core rule
 
 ```
 NO FIXES WITHOUT ROOT CAUSE INVESTIGATION FIRST

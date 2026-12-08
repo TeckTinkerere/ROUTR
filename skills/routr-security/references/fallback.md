@@ -2,7 +2,7 @@
 
 Use when `semgrep` and any rules-auditor skill are both unavailable. Prefer `routr-depth-security` if it's installed — it carries the full phased OWASP-style process; this file is the condensed version.
 
-## Iron law
+## Core rule
 
 ```
 EVERY FINDING SHIPS WITH A CONCRETE EXPLOIT SCENARIO AND A FIX

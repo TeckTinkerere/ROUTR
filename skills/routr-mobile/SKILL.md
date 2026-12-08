@@ -16,7 +16,7 @@ description: "Build Expo or React Native apps (screens, navigation, native UI). 
 
 - Web-only UI → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **Never port web React patterns (div, CSS grid) into RN — native primitives only.**
 

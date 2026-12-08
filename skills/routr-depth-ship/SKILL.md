@@ -7,7 +7,7 @@ description: "Commit and PR discipline when caveman-commit is not installed. Use
 
 Fallback depth for `routr-ship`. Load only when `caveman-commit` is not installed.
 
-## Iron law
+## Core rule
 
 **No commit without verification.**
 

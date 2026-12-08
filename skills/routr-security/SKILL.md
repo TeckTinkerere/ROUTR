@@ -19,7 +19,7 @@ description: "Security pass on code, auth, and cloud rules. Use when: security a
 - General PR feedback with no security angle → `routr-review`
 - Database schema/perf work with no security question → `routr-database`
 
-## Iron law
+## Core rule
 
 **Every finding ships with a concrete exploit scenario and a fix — a severity label with no exploit path is not a finding.**
 

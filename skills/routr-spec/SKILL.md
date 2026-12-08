@@ -23,7 +23,7 @@ description: "Reconcile existing products. Use when: compare current app vs orig
 - Restructure code without behavior changes → `routr-refactor`
 - Low-level artifact inspection/decompilation alone → use `reverse-engineer-anything` directly; no product-spec router needed
 
-## Iron law
+## Core rule
 
 **Distinguish OBSERVED FACT, INFERRED INTENT, and UNKNOWN. Never manufacture why a product changed.**
 

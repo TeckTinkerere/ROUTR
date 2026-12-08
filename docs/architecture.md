@@ -36,7 +36,7 @@ Routers route. They do not replace child skills — but they stay useful without
 
 | Layer | Role | Example |
 |-------|------|---------|
-| ROUTR routers | Situation → ordered children + iron laws | `routr-debug` |
+| ROUTR routers | Situation → ordered children + core rules | `routr-debug` |
 | Child skills | Domain depth | `systematic-debugging`, `frontend-design` |
 | Depth fallbacks | Minimum expertise if child not installed | `routr-depth-debug` |
 

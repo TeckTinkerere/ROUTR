@@ -17,7 +17,7 @@ description: "Design multi-agent systems, agent loops, and eval harnesses. Use w
 - Single AI SDK chat/RAG feature, no architecture question → `routr-ai`
 - Agent UI (chat window, controls) → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **Prototype the harness on one path before scaling prompts — never scale a pattern that hasn't been proven once.**
 

@@ -2,7 +2,7 @@
 
 A promo sells the product's value. A tour shows the site. **This file is the promo path** — the default for any commercial URL, even when the user only names the site. For a portfolio, blog, docs, or event site shown as-is, go back to [launch.md](./launch.md) and use `website-to-video`.
 
-## Iron law
+## Core rule
 
 **Positioning before pixels.** Who is this for, what do they currently do instead, what changes for them? A video without an answer becomes a feature list set to music. If the user cannot answer, route the positioning question to `routr-marketing` first — a two-minute detour that saves a re-render.
 

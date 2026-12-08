@@ -2,7 +2,7 @@
 
 Use when `webapp-testing` and `routr-depth-test` are both unavailable.
 
-## Iron law
+## Core rule
 
 ```
 FAILING TEST BEFORE IMPLEMENTATION WHEN DOING TDD

@@ -20,7 +20,7 @@ description: "Make a small fix, verify it, and commit or open a PR. Use when: 'f
 - Deploy only → `routr-deploy`
 - Reconcile an existing product's specification without code changes → `routr-spec`
 
-## Iron law
+## Core rule
 
 **No commit without verification on the changed behavior.**
 

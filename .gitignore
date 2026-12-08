@@ -7,3 +7,6 @@ Thumbs.db
 
 # local marketing drafts, videos and their secrets
 marketing/
+
+# local code-graph output
+graphify-out/

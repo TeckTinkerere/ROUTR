@@ -25,7 +25,7 @@ description: "Performance: Core Web Vitals, bundle size, re-renders, slow APIs, 
 - Authoring or polishing an animation → `routr-motion` (janky/dropped-frame diagnosis is `routr-perf`; the fix once located is `routr-motion`)
 - Structural cleanup with no measured slowness → `routr-refactor`
 
-## Iron law
+## Core rule
 
 **Measure before and after — no optimization without a baseline number.**
 

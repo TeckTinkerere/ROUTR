@@ -40,14 +40,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Measured
 
-- `routr-spec`: static results moved from 123/200 to 150/231, preserving all original passes and adding zero `must_not_load` violations. An isolated blind before/after comparison scored 195/200 and 226/231, including 31/31 new cases and all three new multi-step chains, with zero violations. Additional single-step assertions protect specification artifact writes from unwanted handoffs. See `docs/plans/2026-10-16-routr-spec.md` for methods, validation and limitations.
+- `routr-spec`: static results moved from 123/200 to 150/231, preserving all original passes and adding zero `must_not_load` violations. An isolated blind before/after comparison scored 195/200 and 226/231, including 31/31 new cases and all three new multi-step chains, with zero violations. Additional single-step assertions protect specification artifact writes from unwanted handoffs. See `docs/design/routr-spec.md` for methods, validation and limitations.
 - On held-out chain prompts with blind Haiku 4.5, chain exact-match rose from 75.0% to 91.7% and router accuracy from 83–88% to 95.8%, with 0 violations (2 runs each).
 
 ## [2.1.0] - 2026-10-09
 
 ### Added
 
-- **Multi-route plans.** An agent now announces the full route upfront (at most 3 steps, each with an exit condition) and re-checks it at every handoff. One router is still active at a time. See `docs/plans/2026-10-09-multi-route.md`.
+- **Multi-route plans.** An agent now announces the full route upfront (at most 3 steps, each with an exit condition) and re-checks it at every handoff. One router is still active at a time. See `docs/design/multi-route-plans.md`.
 - **Companions.** A second router can contribute one checklist section to the active router on a named signal, without taking over (for example `routr-security` alongside `routr-ship` when a diff touches auth).
 - **`skills/routr-catalog/references/routes.json`**, the machine-readable source of truth for handoffs, companions and chains.
 - **Tie-break rule.** When the domain's own machinery is failing (render pipeline, agent loop, AI SDK stream, EAS build), the domain router owns it. Application logic that merely uses the domain still goes to `routr-debug`.
@@ -76,7 +76,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Measured
 
-Blind Haiku 4.5 runs (a subagent that could only read the exported prompts file) scored 148/153, 144/153 and then 152/153 and 149/153 after the description fixes: **97.4 to 99.3% router accuracy and 0 `must_not_load` violations** on the final two runs. Single runs vary by about 3 points. See `docs/plans/2026-09-25-routr-v2.1.md`.
+Blind Haiku 4.5 runs (a subagent that could only read the exported prompts file) scored 148/153, 144/153 and then 152/153 and 149/153 after the description fixes: **97.4 to 99.3% router accuracy and 0 `must_not_load` violations** on the final two runs. Single runs vary by about 3 points. See `docs/design/v2.1-measured-routing.md`.
 
 ## [2.0.1] - 2026-09-05
 

@@ -7,7 +7,7 @@ description: "Minimum OWASP-style security audit process when semgrep and rules-
 
 Fallback depth for `routr-security`. Load only when `semgrep` and any rules-auditor skill (e.g. `firebase-security-rules-auditor`) are both unavailable.
 
-## Iron law
+## Core rule
 
 ```
 EVERY FINDING SHIPS WITH A CONCRETE EXPLOIT SCENARIO AND A FIX

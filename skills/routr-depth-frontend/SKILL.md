@@ -7,7 +7,7 @@ description: "Distinctive UI design when frontend-design is not installed. Use w
 
 Fallback depth for `routr-frontend`. Load only when `frontend-design` is not installed.
 
-## Iron law
+## Core rule
 
 **Design plan before code — self-critique against generic AI defaults.**
 

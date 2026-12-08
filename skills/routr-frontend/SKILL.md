@@ -20,7 +20,7 @@ description: "Build or redesign UI (pages, components, design system). Use when:
 - Mobile Expo/RN → `routr-mobile`
 - Marketing copy only → `routr-marketing`
 
-## Iron law
+## Core rule
 
 **No code before a written design plan that passes self-critique.**
 

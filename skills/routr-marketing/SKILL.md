@@ -16,7 +16,7 @@ description: "Marketing copy, SEO audits, and growth content. Use when: landing 
 
 - Building the landing page UI → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **Never write copy before audience and positioning are defined.**
 

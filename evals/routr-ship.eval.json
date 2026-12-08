@@ -45,7 +45,7 @@
       "must_not_load": [
         "routr-ship"
       ],
-      "boundary": "ship vs debug — user wants speed but cause is unknown, debug's iron law still applies before a commit-ready diff exists"
+      "boundary": "ship vs debug — user wants speed but cause is unknown, debug's core rule still applies before a commit-ready diff exists"
     },
     {
       "prompt": "build a whole new onboarding flow with three screens",

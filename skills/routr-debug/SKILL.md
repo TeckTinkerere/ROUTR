@@ -21,7 +21,7 @@ description: "Find and fix bugs: reproduce → locate → fix. Use when: errors,
 - Security audit → `routr-security`
 - Visual redesign → `routr-frontend`
 
-## Iron law
+## Core rule
 
 **No fixes without root cause investigation first.**
 

@@ -18,7 +18,7 @@ description: "SQL, Postgres, Supabase schema and queries. Use when: migrations, 
 - ORM or client-library setup only, no schema/query work → `routr-integrate`
 - Query bug with unknown cause → `routr-debug`
 
-## Iron law
+## Core rule
 
 **Every multi-tenant table ships with an RLS policy — no exceptions without a stated reason.**
 

@@ -7,7 +7,7 @@ description: "Structured debugging when systematic-debugging is not installed. U
 
 Fallback depth for `routr-debug`. Load only when `systematic-debugging` is not installed.
 
-## Iron law
+## Core rule
 
 ```
 NO FIXES WITHOUT ROOT CAUSE INVESTIGATION FIRST
